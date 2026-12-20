@@ -223,8 +223,8 @@ flowchart TB
     L2 --> L3["RUN npm ci<br/>cached unless L2 changed"]
     L3 --> L4["COPY src<br/>changes: every commit"]
     L4 --> L5["RUN npm run build<br/>reruns every commit"]
-    style L4 fill:#fde2e2
-    style L5 fill:#fde2e2
+    style L4 fill:#fde2e2,color:#111
+    style L5 fill:#fde2e2,color:#111
 ```
 
 ## 2.3 npm ci, Not npm install
